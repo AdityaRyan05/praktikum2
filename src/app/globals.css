@@ -1,3 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* opsional kalau mau pakai flowbite */
+@import 'flowbite';
+
 @import "tailwindcss";
 
 :root {
